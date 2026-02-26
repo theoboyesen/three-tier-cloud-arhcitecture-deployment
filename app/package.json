@@ -1,0 +1,9 @@
+{
+  "name": "three-tier-app",
+  "version": "1.0.0",
+  "description": "Minimal Node.js app for 3-tier AWS architecture demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
